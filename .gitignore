@@ -1,0 +1,12 @@
+# publish helper (my own script, not part of the entry)
+astral_github.py
+astral_replay_push.py
+# make.fun kit (this bounty's own kit, downloaded fresh, not part of the entry)
+u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c-kit/
+kit.tar.gz
+# intermediate render artefacts
+audio.wav
+ffmpeg.err
+render*.log
+still-*.png
+__pycache__/
